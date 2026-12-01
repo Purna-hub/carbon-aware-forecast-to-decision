@@ -1,0 +1,23 @@
+{
+  "protocol_version": "1.0",
+  "timestamp_convention": "EIA-930 UTC time at end of hour; the value at t covers (t-1h, t]; a forecast origin is the end of an hour",
+  "data_vintage": "EIA-930 regional full-history files, revised vintage downloaded November 2026 (data to 24 Nov 2026); first-release values are not archived",
+  "carbon_intensity_and_generation_release": "11:00 America/New_York on the day after the Eastern calendar day containing the hour",
+  "demand_release": "one hour after the end of the hour (usable through the hour before the origin)",
+  "day_ahead_forecast_release": "11:00 America/New_York on the Eastern day covered by the forecast hour",
+  "model_fit_timestamps_utc": {
+    "val2020": "2020-01-01",
+    "val2021": "2021-01-01",
+    "val2022": "2022-01-01",
+    "test": "2023-01-01",
+    "annual2024": "2024-01-01",
+    "annual2025": "2025-01-01",
+    "annual2026": "2026-01-01"
+  },
+  "training_label_rule": "every label of a training or calibration origin must be released by the fit (or calibration-use) timestamp: release(target hour) <= timestamp, for all 48 horizons",
+  "first_evaluation_origin_rule": "evaluation origins start at or after the fit timestamp (validation: 1 January of the fold year; test: 2024-01-01 with the model fitted at 2023-01-01; forward check: 2026-11-03)",
+  "static_conformal_calibration": "origins in 2023; the residual at horizon h is used only if the label of origin+h was released by 2024-01-01 00:00 UTC",
+  "rolling_and_adaptive_conformal_residuals": "a residual enters the window at a test origin only if the release time of its target hour is no later than that origin",
+  "conformal_quantile": "finite-sample order statistic: the ceil((n+1)(1-alpha))-th smallest of n residuals, capped at the largest; no interpolation; no formal guarantee is claimed under temporal dependence and drift",
+  "test_origins": "every 3 hours from 2024-01-01 to 2026-10-31 inclusive; forward check from 2026-11-03"
+}
