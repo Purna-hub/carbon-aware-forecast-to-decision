@@ -1,0 +1,71 @@
+CAL val done 2904 {'now': 0.0, 'oracle': 28.52, 'persist': -0.04, 'snaive': 25.43, 'ridge': 26.16, 'hgb': 26.21, 'lgbm': 26.35, 'et': 26.29, 'rf': 26.17, 'ens': 26.22, 'dhgb': 26.18, 'dens': 26.27} 58 s
+TEX val done 2904 {'now': 0.0, 'oracle': 14.81, 'persist': 0.02, 'snaive': 1.51, 'ridge': 2.84, 'hgb': 3.56, 'lgbm': 4.24, 'et': 3.42, 'rf': 3.32, 'ens': 3.46, 'dhgb': 3.69, 'dens': 3.53} 54 s
+MIDA val done 2904 {'now': 0.0, 'oracle': 4.53, 'persist': 0.02, 'snaive': 1.29, 'ridge': 2.06, 'hgb': 2.37, 'lgbm': 2.44, 'et': 2.3, 'rf': 2.34, 'ens': 2.27, 'dhgb': 2.3, 'dens': 2.28} 56 s
+MIDW val done 2904 {'now': 0.0, 'oracle': 6.67, 'persist': -0.02, 'snaive': 1.85, 'ridge': 2.8, 'hgb': 3.17, 'lgbm': 3.1, 'et': 2.89, 'rf': 2.98, 'ens': 3.14, 'dhgb': 3.12, 'dens': 3.02} 56 s
+NW val done 2904 {'now': 0.0, 'oracle': 12.4, 'persist': 0.01, 'snaive': 7.93, 'ridge': 8.91, 'hgb': 9.29, 'lgbm': 9.44, 'et': 9.31, 'rf': 9.23, 'ens': 9.19, 'dhgb': 9.1, 'dens': 9.06} 57 s
+SE val done 2904 {'now': 0.0, 'oracle': 5.98, 'persist': -0.02, 'snaive': 3.73, 'ridge': 4.26, 'hgb': 4.1, 'lgbm': 4.04, 'et': 4.05, 'rf': 3.99, 'ens': 4.33, 'dhgb': 4.08, 'dens': 4.28} 53 s
+NY val done 2904 {'now': 0.0, 'oracle': 5.77, 'persist': 0.0, 'snaive': 0.99, 'ridge': 2.43, 'hgb': 2.91, 'lgbm': 2.81, 'et': 2.54, 'rf': 2.67, 'ens': 2.67, 'dhgb': 2.68, 'dens': 2.57} 55 s
+NE val done 2904 {'now': 0.0, 'oracle': 8.57, 'persist': -0.03, 'snaive': 3.07, 'ridge': 4.46, 'hgb': 5.26, 'lgbm': 5.27, 'et': 4.94, 'rf': 4.91, 'ens': 5.01, 'dhgb': 5.01, 'dens': 4.85} 57 s
+CAL val done 2904 {'now': 0.0, 'oracle': 27.1, 'persist': -0.02, 'snaive': 24.0, 'ridge': 24.55, 'hgb': 25.01, 'lgbm': 25.08, 'et': 24.89, 'rf': 24.8, 'ens': 24.9, 'dhgb': 24.99, 'dens': 24.95} 49 s
+TEX val done 2904 {'now': 0.0, 'oracle': 15.1, 'persist': 0.1, 'snaive': 2.07, 'ridge': 4.33, 'hgb': 5.33, 'lgbm': 5.47, 'et': 5.14, 'rf': 4.8, 'ens': 5.23, 'dhgb': 5.16, 'dens': 5.05} 47 s
+MIDA val done 2904 {'now': 0.0, 'oracle': 5.15, 'persist': -0.02, 'snaive': 1.88, 'ridge': 3.06, 'hgb': 3.36, 'lgbm': 3.35, 'et': 3.2, 'rf': 3.22, 'ens': 3.33, 'dhgb': 3.35, 'dens': 3.3} 48 s
+MIDW val done 2904 {'now': 0.0, 'oracle': 7.02, 'persist': -0.07, 'snaive': 2.42, 'ridge': 3.42, 'hgb': 3.66, 'lgbm': 3.68, 'et': 3.57, 'rf': 3.73, 'ens': 3.66, 'dhgb': 3.56, 'dens': 3.63} 45 s
+NW val done 2904 {'now': 0.0, 'oracle': 11.54, 'persist': 0.01, 'snaive': 7.3, 'ridge': 8.32, 'hgb': 8.55, 'lgbm': 8.48, 'et': 8.45, 'rf': 8.48, 'ens': 8.52, 'dhgb': 8.47, 'dens': 8.51} 48 s
+SE val done 2904 {'now': 0.0, 'oracle': 4.89, 'persist': -0.0, 'snaive': 2.24, 'ridge': 2.45, 'hgb': 2.18, 'lgbm': 2.06, 'et': 2.17, 'rf': 2.07, 'ens': 2.49, 'dhgb': 2.43, 'dens': 2.51} 46 s
+NY val done 2904 {'now': 0.0, 'oracle': 7.09, 'persist': 0.04, 'snaive': 2.58, 'ridge': 4.34, 'hgb': 4.52, 'lgbm': 4.57, 'et': 4.5, 'rf': 4.43, 'ens': 4.54, 'dhgb': 4.54, 'dens': 4.52} 47 s
+NE val done 2904 {'now': 0.0, 'oracle': 8.07, 'persist': -0.01, 'snaive': 4.37, 'ridge': 5.7, 'hgb': 6.13, 'lgbm': 6.05, 'et': 6.09, 'rf': 5.98, 'ens': 6.06, 'dhgb': 6.08, 'dens': 5.97} 52 s
+CAL val done 2912 {'now': 0.0, 'oracle': 27.04, 'persist': 0.01, 'snaive': 24.36, 'ridge': 24.77, 'hgb': 24.76, 'lgbm': 24.71, 'et': 24.56, 'rf': 24.56, 'ens': 24.84, 'dhgb': 24.69, 'dens': 24.78} 35 s
+TEX val done 2912 {'now': 0.0, 'oracle': 18.07, 'persist': 0.19, 'snaive': 6.95, 'ridge': 9.33, 'hgb': 9.63, 'lgbm': 9.98, 'et': 9.68, 'rf': 9.82, 'ens': 10.01, 'dhgb': 9.81, 'dens': 10.11} 32 s
+MIDA val done 2912 {'now': 0.0, 'oracle': 7.44, 'persist': 0.04, 'snaive': 4.26, 'ridge': 5.25, 'hgb': 5.62, 'lgbm': 5.73, 'et': 5.58, 'rf': 5.58, 'ens': 5.53, 'dhgb': 5.61, 'dens': 5.49} 32 s
+MIDW val done 2912 {'now': 0.0, 'oracle': 8.92, 'persist': -0.01, 'snaive': 4.34, 'ridge': 5.58, 'hgb': 5.66, 'lgbm': 5.81, 'et': 5.8, 'rf': 5.86, 'ens': 5.95, 'dhgb': 5.58, 'dens': 5.71} 31 s
+NW val done 2912 {'now': 0.0, 'oracle': 10.24, 'persist': 0.04, 'snaive': 6.02, 'ridge': 6.86, 'hgb': 6.64, 'lgbm': 6.8, 'et': 7.01, 'rf': 6.99, 'ens': 6.95, 'dhgb': 6.75, 'dens': 6.85} 32 s
+SE val done 2912 {'now': 0.0, 'oracle': 4.88, 'persist': 0.02, 'snaive': 1.48, 'ridge': 1.9, 'hgb': 1.61, 'lgbm': 1.65, 'et': 1.43, 'rf': 1.31, 'ens': 1.94, 'dhgb': 1.74, 'dens': 1.93} 30 s
+NY val done 2912 {'now': 0.0, 'oracle': 10.44, 'persist': -0.05, 'snaive': 6.25, 'ridge': 7.89, 'hgb': 8.24, 'lgbm': 8.32, 'et': 8.06, 'rf': 7.98, 'ens': 8.18, 'dhgb': 8.13, 'dens': 8.14} 30 s
+NE val done 2912 {'now': 0.0, 'oracle': 9.7, 'persist': -0.07, 'snaive': 5.81, 'ridge': 6.92, 'hgb': 7.41, 'lgbm': 7.47, 'et': 7.22, 'rf': 7.22, 'ens': 7.21, 'dhgb': 7.45, 'dens': 7.29} 32 s
+PRIMARY lgbm
+CAL test done 8280 {'now': 0.0, 'oracle': 27.15, 'persist': 0.02, 'snaive': 23.02, 'ridge': 23.47, 'hgb': 23.16, 'lgbm': 23.05, 'et': 23.01, 'rf': 23.04, 'ens': 23.44, 'dhgb': 23.55, 'dens': 23.63} 167 s
+TEX test done 8241 {'now': 0.0, 'oracle': 24.71, 'persist': 0.1, 'snaive': 16.19, 'ridge': 9.45, 'hgb': 6.43, 'lgbm': 8.54, 'et': 13.35, 'rf': 13.51, 'ens': 9.29, 'dhgb': 13.32, 'dens': 13.72} 163 s
+MIDA test done 8242 {'now': 0.0, 'oracle': 6.66, 'persist': -0.0, 'snaive': 3.16, 'ridge': 3.02, 'hgb': 1.91, 'lgbm': 2.24, 'et': 2.07, 'rf': 2.27, 'ens': 2.55, 'dhgb': 3.38, 'dens': 3.29} 158 s
+MIDW test done 8280 {'now': 0.0, 'oracle': 9.55, 'persist': 0.02, 'snaive': 3.32, 'ridge': 3.18, 'hgb': 1.15, 'lgbm': 1.21, 'et': 1.52, 'rf': 1.39, 'ens': 1.86, 'dhgb': 3.26, 'dens': 3.34} 157 s
+NW test done 8280 {'now': 0.0, 'oracle': 18.38, 'persist': 0.0, 'snaive': 14.65, 'ridge': 15.35, 'hgb': 15.36, 'lgbm': 15.32, 'et': 15.24, 'rf': 15.36, 'ens': 15.47, 'dhgb': 15.22, 'dens': 15.41} 163 s
+SE test done 8280 {'now': 0.0, 'oracle': 9.13, 'persist': -0.01, 'snaive': 5.58, 'ridge': 6.63, 'hgb': 6.52, 'lgbm': 6.33, 'et': 6.23, 'rf': 6.27, 'ens': 6.75, 'dhgb': 6.32, 'dens': 6.57} 163 s
+NY test done 8254 {'now': 0.0, 'oracle': 7.04, 'persist': 0.01, 'snaive': 2.51, 'ridge': 2.96, 'hgb': 2.71, 'lgbm': 2.98, 'et': 2.62, 'rf': 2.63, 'ens': 2.96, 'dhgb': 3.1, 'dens': 3.15} 160 s
+NE test done 8264 {'now': 0.0, 'oracle': 10.38, 'persist': -0.02, 'snaive': 3.16, 'ridge': 4.75, 'hgb': 3.57, 'lgbm': 3.87, 'et': 3.81, 'rf': 3.69, 'ens': 4.5, 'dhgb': 4.07, 'dens': 4.75} 167 s
+CAL test(light) done 8280 {'now': 0.0, 'oracle': 27.15, 'persist': 0.02, 'snaive': 23.02, 'ridge': 23.41, 'hgb': 23.14, 'lgbm': 23.04, 'et': 23.06, 'rf': 23.08, 'ens': 23.38, 'dhgb': 23.46, 'dens': 23.51} 96 s
+TEX test(light) done 8241 {'now': 0.0, 'oracle': 24.71, 'persist': 0.1, 'snaive': 16.19, 'ridge': 8.88, 'hgb': 3.89, 'lgbm': 7.03, 'et': 12.71, 'rf': 11.18, 'ens': 7.07, 'dhgb': 13.74, 'dens': 13.67} 92 s
+MIDA test(light) done 8242 {'now': 0.0, 'oracle': 6.66, 'persist': -0.0, 'snaive': 3.16, 'ridge': 3.2, 'hgb': 2.11, 'lgbm': 2.19, 'et': 2.08, 'rf': 2.31, 'ens': 2.76, 'dhgb': 3.54, 'dens': 3.42} 93 s
+MIDW test(light) done 8280 {'now': 0.0, 'oracle': 9.55, 'persist': 0.02, 'snaive': 3.32, 'ridge': 3.08, 'hgb': 1.24, 'lgbm': 1.26, 'et': 1.45, 'rf': 1.21, 'ens': 1.87, 'dhgb': 3.09, 'dens': 3.2} 86 s
+NW test(light) done 8280 {'now': 0.0, 'oracle': 18.38, 'persist': 0.0, 'snaive': 14.65, 'ridge': 15.26, 'hgb': 15.23, 'lgbm': 15.33, 'et': 15.36, 'rf': 15.23, 'ens': 15.36, 'dhgb': 15.24, 'dens': 15.34} 94 s
+SE test(light) done 8280 {'now': 0.0, 'oracle': 9.13, 'persist': -0.01, 'snaive': 5.58, 'ridge': 6.67, 'hgb': 6.49, 'lgbm': 6.5, 'et': 6.41, 'rf': 6.25, 'ens': 6.78, 'dhgb': 6.37, 'dens': 6.63} 88 s
+NY test(light) done 8254 {'now': 0.0, 'oracle': 7.04, 'persist': 0.01, 'snaive': 2.51, 'ridge': 3.31, 'hgb': 3.11, 'lgbm': 3.49, 'et': 2.92, 'rf': 2.98, 'ens': 3.38, 'dhgb': 3.41, 'dens': 3.43} 92 s
+NE test(light) done 8264 {'now': 0.0, 'oracle': 10.38, 'persist': -0.02, 'snaive': 3.16, 'ridge': 6.3, 'hgb': 6.33, 'lgbm': 6.39, 'et': 6.05, 'rf': 6.03, 'ens': 6.52, 'dhgb': 6.27, 'dens': 6.48} 91 s
+CAL test(light) done 8280 {'now': 0.0, 'oracle': 27.15, 'persist': 0.0, 'snaive': 22.85, 'ridge': 23.39, 'hgb': 23.43, 'lgbm': 23.21, 'et': 23.22, 'rf': 23.19, 'ens': 23.54, 'dhgb': 23.6, 'dens': 23.57} 96 s
+TEX test(light) done 8248 {'now': 0.0, 'oracle': 24.72, 'persist': 0.05, 'snaive': 16.19, 'ridge': 10.55, 'hgb': 9.15, 'lgbm': 12.36, 'et': 12.8, 'rf': 13.18, 'ens': 11.86, 'dhgb': 16.55, 'dens': 16.33} 92 s
+MIDA test(light) done 8242 {'now': 0.0, 'oracle': 6.66, 'persist': 0.03, 'snaive': 3.41, 'ridge': 3.66, 'hgb': 2.86, 'lgbm': 2.86, 'et': 2.54, 'rf': 2.67, 'ens': 3.52, 'dhgb': 3.58, 'dens': 3.75} 95 s
+MIDW test(light) done 8280 {'now': 0.0, 'oracle': 9.55, 'persist': -0.06, 'snaive': 3.39, 'ridge': 3.3, 'hgb': 2.35, 'lgbm': 2.26, 'et': 2.61, 'rf': 2.35, 'ens': 2.65, 'dhgb': 3.65, 'dens': 3.68} 93 s
+NW test(light) done 8280 {'now': 0.0, 'oracle': 18.38, 'persist': 0.01, 'snaive': 14.61, 'ridge': 15.24, 'hgb': 15.24, 'lgbm': 15.24, 'et': 15.44, 'rf': 15.31, 'ens': 15.55, 'dhgb': 15.52, 'dens': 15.59} 95 s
+SE test(light) done 8280 {'now': 0.0, 'oracle': 9.13, 'persist': 0.01, 'snaive': 5.98, 'ridge': 6.8, 'hgb': 6.82, 'lgbm': 6.8, 'et': 6.67, 'rf': 6.66, 'ens': 6.9, 'dhgb': 6.68, 'dens': 6.81} 88 s
+NY test(light) done 8254 {'now': 0.0, 'oracle': 7.04, 'persist': 0.0, 'snaive': 2.88, 'ridge': 3.55, 'hgb': 3.75, 'lgbm': 3.87, 'et': 3.53, 'rf': 3.68, 'ens': 3.76, 'dhgb': 3.91, 'dens': 3.82} 91 s
+NE test(light) done 8264 {'now': 0.0, 'oracle': 10.38, 'persist': -0.02, 'snaive': 3.48, 'ridge': 6.37, 'hgb': 6.62, 'lgbm': 6.77, 'et': 6.45, 'rf': 6.55, 'ens': 6.7, 'dhgb': 6.57, 'dens': 6.65} 96 s
+CAL test(light) done 8280 {'now': 0.0, 'oracle': 27.15, 'persist': 0.02, 'snaive': 23.02, 'ridge': 23.47, 'hgb': 23.16, 'lgbm': 23.05, 'et': 23.01, 'rf': 23.04, 'ens': 23.44, 'dhgb': 23.55, 'dens': 23.63} 91 s
+TEX test(light) done 8241 {'now': 0.0, 'oracle': 24.71, 'persist': 0.1, 'snaive': 16.19, 'ridge': 9.45, 'hgb': 6.43, 'lgbm': 8.54, 'et': 13.35, 'rf': 13.51, 'ens': 9.29, 'dhgb': 13.32, 'dens': 13.72} 87 s
+MIDW test(light) done 8280 {'now': 0.0, 'oracle': 9.55, 'persist': 0.02, 'snaive': 3.32, 'ridge': 3.18, 'hgb': 1.15, 'lgbm': 1.21, 'et': 1.52, 'rf': 1.39, 'ens': 1.86, 'dhgb': 3.26, 'dens': 3.34} 85 s
+NW test(light) done 8280 {'now': 0.0, 'oracle': 18.38, 'persist': 0.0, 'snaive': 14.65, 'ridge': 15.35, 'hgb': 15.36, 'lgbm': 15.32, 'et': 15.24, 'rf': 15.36, 'ens': 15.47, 'dhgb': 15.22, 'dens': 15.41} 89 s
+SE test(light) done 8280 {'now': 0.0, 'oracle': 9.13, 'persist': -0.01, 'snaive': 5.58, 'ridge': 6.63, 'hgb': 6.52, 'lgbm': 6.33, 'et': 6.23, 'rf': 6.27, 'ens': 6.75, 'dhgb': 6.32, 'dens': 6.57} 86 s
+NE test(light) done 8264 {'now': 0.0, 'oracle': 10.38, 'persist': -0.02, 'snaive': 3.16, 'ridge': 4.75, 'hgb': 3.57, 'lgbm': 3.87, 'et': 3.81, 'rf': 3.69, 'ens': 4.5, 'dhgb': 4.07, 'dens': 4.75} 88 s
+CAL test(light) done 8280 {'now': 0.0, 'oracle': 27.15, 'persist': 0.09, 'snaive': 22.81, 'ridge': 23.42, 'hgb': 23.46, 'lgbm': 23.28, 'et': 23.23, 'rf': 23.17, 'ens': 23.54, 'dhgb': 23.65, 'dens': 23.6} 93 s
+CAL annual done {'now': 0.0, 'oracle': 27.15, 'persist': 0.02, 'snaive': 23.02, 'ridge': 23.51, 'hgb': 23.51, 'lgbm': 23.55, 'ens': 23.63, 'dhgb': 23.74, 'dens': 23.67} 115 s
+TEX annual done {'now': 0.0, 'oracle': 24.71, 'persist': 0.1, 'snaive': 16.19, 'ridge': 15.72, 'hgb': 16.97, 'lgbm': 17.1, 'ens': 17.11, 'dhgb': 17.57, 'dens': 17.47} 107 s
+MIDA annual done {'now': 0.0, 'oracle': 6.66, 'persist': -0.0, 'snaive': 3.16, 'ridge': 3.37, 'hgb': 3.52, 'lgbm': 3.7, 'ens': 3.51, 'dhgb': 3.83, 'dens': 3.71} 121 s
+MIDW annual done {'now': 0.0, 'oracle': 9.55, 'persist': 0.02, 'snaive': 3.32, 'ridge': 3.42, 'hgb': 3.29, 'lgbm': 3.4, 'ens': 3.49, 'dhgb': 3.95, 'dens': 3.86} 121 s
+NW annual done {'now': 0.0, 'oracle': 18.38, 'persist': 0.0, 'snaive': 14.65, 'ridge': 15.36, 'hgb': 15.44, 'lgbm': 15.55, 'ens': 15.44, 'dhgb': 15.42, 'dens': 15.43} 128 s
+SE annual done {'now': 0.0, 'oracle': 9.13, 'persist': -0.01, 'snaive': 5.58, 'ridge': 6.67, 'hgb': 6.9, 'lgbm': 6.98, 'ens': 6.89, 'dhgb': 6.77, 'dens': 6.82} 117 s
+NY annual done {'now': 0.0, 'oracle': 7.04, 'persist': 0.01, 'snaive': 2.51, 'ridge': 3.11, 'hgb': 3.55, 'lgbm': 3.82, 'ens': 3.44, 'dhgb': 3.56, 'dens': 3.49} 119 s
+NE annual done {'now': 0.0, 'oracle': 10.38, 'persist': -0.02, 'snaive': 3.16, 'ridge': 4.81, 'hgb': 4.77, 'lgbm': 5.0, 'ens': 5.11, 'dhgb': 4.67, 'dens': 4.95} 118 s
+CAL annual done {'now': 0.0, 'oracle': 27.15, 'persist': 0.02, 'snaive': 23.02, 'ridge': 23.51, 'hgb': 23.52, 'lgbm': 23.58, 'ens': 23.61, 'dhgb': 23.73, 'dens': 23.67} 119 s
+TEX annual done {'now': 0.0, 'oracle': 24.71, 'persist': 0.1, 'snaive': 16.19, 'ridge': 15.72, 'hgb': 17.01, 'lgbm': 17.17, 'ens': 17.15, 'dhgb': 17.64, 'dens': 17.59} 110 s
+MIDW annual done {'now': 0.0, 'oracle': 9.55, 'persist': 0.02, 'snaive': 3.32, 'ridge': 3.42, 'hgb': 3.8, 'lgbm': 4.0, 'ens': 3.8, 'dhgb': 4.17, 'dens': 4.04} 111 s
+NW annual done {'now': 0.0, 'oracle': 18.38, 'persist': 0.0, 'snaive': 14.65, 'ridge': 15.37, 'hgb': 15.48, 'lgbm': 15.56, 'ens': 15.43, 'dhgb': 15.4, 'dens': 15.41} 118 s
+SE annual done {'now': 0.0, 'oracle': 9.13, 'persist': -0.01, 'snaive': 5.58, 'ridge': 6.67, 'hgb': 6.92, 'lgbm': 6.95, 'ens': 6.93, 'dhgb': 6.77, 'dens': 6.84} 115 s
+NE annual done {'now': 0.0, 'oracle': 10.38, 'persist': -0.02, 'snaive': 3.16, 'ridge': 4.81, 'hgb': 4.77, 'lgbm': 4.87, 'ens': 5.06, 'dhgb': 4.6, 'dens': 4.93} 123 s
+ALLDONE
