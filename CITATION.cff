@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or the stored results, please cite the associated article."
+title: "Forecast-to-decision evaluation of carbon-aware computing: code and results"
+type: software
+authors:
+  - family-names: Munigadapa
+    given-names: Purnachary
+    affiliation: "School of Engineering, Anurag University, Hyderabad, Telangana, India"
+license: MIT
+date-released: 2026-12-01
+repository-code: "https://github.com/<user>/<repository>"
+preferred-citation:
+  type: article
+  title: "Forecast-to-Decision Evaluation of Carbon-Aware Computing: A Multi-Grid Study of Carbon-Intensity Prediction and Workload Scheduling"
+  authors:
+    - family-names: Munigadapa
+      given-names: Purnachary
+  journal: "Sustainable Computing: Informatics and Systems"
+  notes: "Submitted"
