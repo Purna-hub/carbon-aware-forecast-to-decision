@@ -1,0 +1,7 @@
+folds ['val2020', 'val2021', 'val2022'] {'val2020': ['CAL', 'MIDA', 'MIDW', 'NE', 'NW', 'NY', 'SE', 'TEX'], 'val2021': ['CAL', 'MIDA', 'MIDW', 'NE', 'NW', 'NY', 'SE', 'TEX'], 'val2022': ['CAL', 'MIDA', 'MIDW', 'NE', 'NW', 'NY', 'SE', 'TEX']}
+val2020 {'snaive': 7.43, 'ridge': 8.56, 'hgb': 8.7, 'lgbm': 8.81, 'et': 8.67, 'rf': 8.66, 'ens': 8.83, 'dhgb': 8.72, 'dens': 8.79, 'oracle': 12.09}
+val2021 {'snaive': 5.86, 'ridge': 7.02, 'hgb': 7.34, 'lgbm': 7.34, 'et': 7.25, 'rf': 7.19, 'ens': 7.34, 'dhgb': 7.32, 'dens': 7.31, 'oracle': 10.75}
+val2022 {'snaive': 5.73, 'ridge': 6.74, 'hgb': 7.11, 'lgbm': 7.21, 'et': 6.97, 'rf': 6.95, 'ens': 7.03, 'dhgb': 7.02, 'dens': 6.98, 'oracle': 10.91}
+mean over folds {'snaive': 6.34, 'ridge': 7.44, 'hgb': 7.72, 'lgbm': 7.79, 'et': 7.63, 'rf': 7.6, 'ens': 7.73, 'dhgb': 7.69, 'dens': 7.69, 'oracle': 11.25}
+ranks {'val2020': {'ridge': 8, 'hgb': 5, 'lgbm': 2, 'et': 6, 'rf': 7, 'ens': 1, 'dhgb': 4, 'dens': 3}, 'val2021': {'ridge': 8, 'hgb': 1, 'lgbm': 2, 'et': 6, 'rf': 7, 'ens': 3, 'dhgb': 4, 'dens': 5}, 'val2022': {'ridge': 8, 'hgb': 2, 'lgbm': 1, 'et': 6, 'rf': 7, 'ens': 3, 'dhgb': 4, 'dens': 5}}
+PRIMARY = lgbm
