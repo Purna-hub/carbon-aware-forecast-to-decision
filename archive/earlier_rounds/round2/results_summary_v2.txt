@@ -1,0 +1,28 @@
+Mean savings vs run-now (%), avg over 8 scenarios
+region ['oracle', 'snaive', 'ridge', 'hgb', 'ens', 'dhgb', 'dens']
+CAL [np.float64(29.28), np.float64(24.48), np.float64(25.61), np.float64(25.33), np.float64(25.61), np.float64(25.66), np.float64(25.76)]
+MIDA [np.float64(7.61), np.float64(3.86), np.float64(4.65), np.float64(3.55), np.float64(4.13), np.float64(4.61), np.float64(4.71)]
+MIDW [np.float64(10.69), np.float64(3.98), np.float64(4.26), np.float64(3.01), np.float64(3.36), np.float64(4.43), np.float64(4.58)]
+NE [np.float64(12.03), np.float64(4.66), np.float64(9.77), np.float64(9.84), np.float64(9.93), np.float64(9.71), np.float64(9.82)]
+NW [np.float64(20.01), np.float64(15.73), np.float64(16.1), np.float64(16.48), np.float64(16.68), np.float64(16.69), np.float64(16.65)]
+NY [np.float64(8.19), np.float64(3.45), np.float64(5.03), np.float64(5.3), np.float64(5.26), np.float64(5.24), np.float64(5.22)]
+SE [np.float64(10.82), np.float64(7.2), np.float64(8.19), np.float64(8.14), np.float64(8.36), np.float64(7.88), np.float64(8.14)]
+TEX [np.float64(27.15), np.float64(17.98), np.float64(12.77), np.float64(13.4), np.float64(14.64), np.float64(17.88), np.float64(17.95)]
+ALL [np.float64(15.72), np.float64(10.17), np.float64(10.8), np.float64(10.63), np.float64(11.0), np.float64(11.51), np.float64(11.6)]
+
+64 cells: DENS vs ...
+dens_vs_ens {'better': 32, 'worse': 19, 'inconclusive': 13, 'mean_pp': 0.606}
+dens_vs_snaive {'better': 52, 'worse': 2, 'inconclusive': 10, 'mean_pp': 1.436}
+dens_vs_hgb {'better': 37, 'worse': 4, 'inconclusive': 23, 'mean_pp': 0.972}
+dens_vs_ridge {'better': 37, 'worse': 4, 'inconclusive': 23, 'mean_pp': 0.805}
+dhgb_vs_snaive {'better': 45, 'worse': 4, 'inconclusive': 15, 'mean_pp': 1.345}
+dens beats best of snaive/ridge/hgb/ens (point est.) in 26 of 64
+per-region dens vs ens / vs snaive mean pp:
+CAL 0.15 1.27
+MIDA 0.58 0.85
+MIDW 1.22 0.6
+NE -0.11 5.16
+NW -0.04 0.92
+NY -0.04 1.77
+SE -0.22 0.93
+TEX 3.31 -0.02
